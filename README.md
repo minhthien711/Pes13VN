@@ -14,13 +14,13 @@ PES13-VN is an unofficial Vietnamese customization and packaging project based o
 - **Installation Path:** `sdmc:/switch/Pes13-VN/`
 
 ---
-|Features|
-60 fps in-match at stock clocks: dynamic 3D 720p–1080p with native 1080p HUD in docked mode, fixed native 720p in handheld mode, with SMAA 1×.
-Native 30/60 fps pacing: 60 fps gameplay and 30 fps replays, set pieces, and cutscenes with even 2-refresh cadence.
-Full platform support: stereo audio and commentary, full video playback, saves, Switch software keyboard, and 1–4 local controllers.
-Multi-region & DLC: supports both EU and USA base copies, importing commentary and text from other regions, and Data Packs 1–6.
-In-game menu (Minus + R3): live settings, Show FPS counter, and controller layout.
+## 🎮 Features
 
+- **60 FPS in-match at stock clocks:** Dynamic 3D resolution from 720p to 1080p with native 1080p HUD in Docked Mode, fixed native 720p in Handheld Mode, and SMAA 1× anti-aliasing.
+- **Native 30/60 FPS pacing:** Smooth 60 FPS gameplay and 30 FPS replays, set pieces, and cutscenes with even 2-refresh cadence.
+- **Full platform support:** Stereo audio and commentary, full video playback, game saves, Nintendo Switch software keyboard, and support for 1–4 local controllers.
+- **Multi-region & DLC:** Supports both **EU** and **USA** base copies, importing commentary and text from other regions, and **Data Packs 1–6**.
+- **In-game menu (Minus + R3):** Live settings, **Show FPS** counter, and controller layout.
 
 Choose one of the following mirrors for the `switch.zip` installation package.
 
