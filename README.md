@@ -3,7 +3,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/minhthien711/Pes13VN/main/background.png" alt="PES13-VN Background" width="100%">
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minhthien711/Pes13VN/main/Pes1.jpg" alt="PES13-VN Background" width="100%">
+</p>
 **PES 2013 — Vietnamese Edition / 2025–2026 Season**
 
 PES13-VN is an unofficial Vietnamese customization and packaging project based on [Erikssen04/pes13-nx](https://github.com/Erikssen04/pes13-nx). The upstream project brings the Xbox 360 version of Pro Evolution Soccer 2013 to Nintendo Switch through ahead-of-time recompilation and a native Switch runtime.
